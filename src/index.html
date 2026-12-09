@@ -1,9 +1,179 @@
 <!doctype html>
-<html lang="en">
+
+<html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>黃楷恩個人網站</title>
+
+    <title>黃楷恩個人網站 | MCU IM</title>
+
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+
+  <body>
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo">KAI-EN HUANG</a>
+
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#">首頁</a></li>
+
+            <li><a href="#about">關於我</a></li>
+
+            <li><a href="#skills">技能與經歷</a></li>
+
+            <li><a href="#projects">作品集</a></li>
+
+            <li><a href="#contact">聯絡方式</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="subtitle">銘傳大學 資訊管理學系</p>
+
+          <h1>你好!我是 <span>黃楷恩</span></h1>
+
+          <p class="intro">
+            熱衷於程式設計、網頁前端開發與電腦硬體組裝。目前正專注於學習 Java 物件導向程式設計、HTML/CSS 網頁架構以及 Git 版本控制。
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">查看我的作品</a>
+
+            <a href="https://github.com/CaienGh" target="_blank" class="btn outline-btn">GitHub 主頁</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="avatar-placeholder">
+            <span>KH</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">關於我</h2>
+
+        <div class="about-card">
+          <p>
+            目前就讀於<strong>銘傳大學資訊管理學系</strong>，平時喜歡動手解決技術問題，使用 VS Code 與 Git 進行專案開發皆有實際操作經驗。
+          </p>
+
+          <div class="info-grid">
+            <div class="info-item"><strong>就讀學校：</strong>銘傳大學 資訊管理學系</div>
+
+            <div class="info-item"><strong>居住地區：</strong>台灣 桃園市桃園區</div>
+
+            <div class="info-item"><strong>開發工具：</strong>VS Code / Git / TortoiseGit</div>
+
+            <div class="info-item"><strong>興趣領域：</strong>網頁設計、PC 硬體、電腦遊戲</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">技能與經歷</h2>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>技術與工具</h3>
+
+            <div class="skill-tags">
+              <span class="tag">HTML5</span>
+
+              <span class="tag">CSS3 / RWD</span>
+
+              <span class="tag">Java 程式設計</span>
+
+              <span class="tag">Git / GitHub</span>
+
+              <span class="tag">PC 硬體組裝與除錯</span>
+
+              <span class="tag">Canva 視覺設計</span>
+            </div>
+
+            <p class="card-desc">
+              具備基礎網頁切版與靜態網站部署（GitHub Pages）能力，熟悉 Java 基礎語法、方法重載與遞迴邏輯，並能運用版本控制管理專案進度。
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>學業與經歷</h3>
+
+            <p class="timeline-title">銘傳大學 資訊管理學系</p>
+
+            <ul class="exp-list">
+              <li>新興高中 普通科</li>
+
+              <li>中興國中</li>
+
+              <li>中山國小</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">作品集</h2>
+
+        <div class="grid-3">
+          <div class="card project-card">
+            <div class="project-badge">網頁設計期末專案</div>
+
+            <h3>個人響應式網站</h3>
+
+            <p>使用純 HTML5 與 CSS3 撰寫語意化網頁架構，結合 Flexbox 與 Grid 實現跨裝置版面適應，並透過 GitHub Pages 完成自動化部署。</p>
+          </div>
+
+          <div class="card project-card">
+            <div class="project-badge">學術小論文研究</div>
+
+            <h3>生成式 AI 世代資訊判讀研究</h3>
+
+            <p>探討學生族群與中年族群（45–60 歲）在操作生成式 AI 工具與資訊檢索判讀上的能力差異與數位平權議題。</p>
+          </div>
+
+          <div class="card project-card">
+            <div class="project-badge">自主學習與商業分析</div>
+
+            <h3>供應鏈與企業數位轉型探究</h3>
+
+            <p>深入分析最後一哩路物流與逆向物流運作模式，並探討半導體 AI 生態系與跨國企業數位轉型策略。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section bg-dark">
+      <div class="container contact-container">
+        <h2 class="section-title text-white">聯絡方式</h2>
+
+        <p class="contact-desc">歡迎透過 GitHub 或電子郵件與我交流 ！</p>
+
+        <div class="contact-links">
+          <a href="https://github.com/CaienGh" target="_blank" class="btn primary-btn">GitHub: KaienGh</a>
+
+          <a href="#home" class="btn outline-btn-light">回到頂部 ↑</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 黃楷恩 (Kai-En Huang). All Rights Reserved. | 銘傳大學 115-1 網頁設計期末專案</p>
+      </div>
+    </footer>
+  </body>
 </html>
