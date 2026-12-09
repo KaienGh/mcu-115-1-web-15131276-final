@@ -32,7 +32,6 @@ body {
   padding: 0 24px;
 }
 
-/* 導覽列 */
 .navbar {
   position: sticky;
   top: 0;
@@ -49,7 +48,6 @@ body {
   height: 76px;
 }
 
-/* 左側藍綠色 Portfolio 標題 */
 .logo {
   font-size: 1.5rem;
   font-weight: 800;
@@ -58,7 +56,6 @@ body {
   letter-spacing: 0.5px;
 }
 
-/* 中間導覽連結 */
 .nav-links {
   display: flex;
   list-style: none;
@@ -75,7 +72,6 @@ body {
   transition: color 0.2s;
 }
 
-/* 當前頁面紫色文字 + 下方小圓點 */
 .nav-links a:hover,
 .nav-links a.active {
   color: #6366f1;
@@ -94,7 +90,6 @@ body {
   background-color: #6366f1;
 }
 
-/* 右側淺藍圓角下載履歷按鈕 */
 .btn-download {
   display: inline-flex;
   align-items: center;
@@ -111,20 +106,22 @@ body {
   transition: all 0.25s ease;
 }
 
-/* 滑鼠放上去變色 */
 .btn-download:hover {
   background-color: #38bdf8;
   color: #ffffff;
   transform: translateY(-2px);
 }
 
-/* 主視覺區 */
 .hero {
-  padding: 90px 0;
+  min-height: calc(100vh - 76px);
+  display: flex;
+  align-items: center;
+  padding: 60px 0;
   background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
 }
 
 .hero-content {
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -162,36 +159,69 @@ body {
 
 .hero-buttons {
   display: flex;
-  gap: 14px;
+  gap: 16px;
+  margin-bottom: 36px;
 }
 
 .btn {
-  display: inline-block;
-  padding: 12px 24px;
-  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 14px;
   font-weight: 600;
+  font-size: 0.95rem;
   text-decoration: none;
-  transition: all 0.2s;
+  transition: all 0.25s ease;
 }
 
 .primary-btn {
-  background-color: var(--primary-color);
+  background-color: #635bff;
   color: var(--white);
 }
 
 .primary-btn:hover {
-  background-color: var(--primary-dark);
+  background-color: #4338ca;
   transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(67, 56, 202, 0.35);
 }
 
 .outline-btn {
-  border: 2px solid var(--primary-color);
-  color: var(--primary-color);
+  background-color: #bae6fd;
+  color: #1e293b;
+  border: none;
 }
 
 .outline-btn:hover {
-  background-color: var(--primary-color);
+  background-color: #38bdf8;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.hero-socials {
+  display: flex;
+  gap: 18px;
+}
+
+.hero-socials a {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+}
+
+.hero-socials a:hover {
+  background-color: #635bff;
   color: var(--white);
+  transform: translateY(-3px);
 }
 
 .outline-btn-light {
@@ -204,7 +234,6 @@ body {
   color: var(--bg-dark);
 }
 
-/* 頭像區塊 */
 .avatar-placeholder {
   width: 220px;
   height: 220px;
@@ -219,7 +248,6 @@ body {
   box-shadow: 0 20px 25px -5px rgba(37, 99, 235, 0.2);
 }
 
-/* 通用區塊樣式 */
 .section {
   padding: 80px 0;
 }
@@ -255,7 +283,6 @@ body {
   border-radius: 2px;
 }
 
-/* 關於我卡片 */
 .about-card {
   background: var(--white);
   border: 1px solid var(--border-color);
@@ -278,7 +305,6 @@ body {
   border-top: 1px solid var(--border-color);
 }
 
-/* 網格與卡片 */
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -310,7 +336,6 @@ body {
   color: var(--bg-dark);
 }
 
-/* 技能標籤與經歷 */
 .skill-tags {
   display: flex;
   flex-wrap: wrap;
@@ -348,7 +373,6 @@ body {
   margin-bottom: 8px;
 }
 
-/* 作品卡片標籤 */
 .project-badge {
   display: inline-block;
   font-size: 0.8rem;
@@ -365,7 +389,6 @@ body {
   font-size: 0.95rem;
 }
 
-/* 聯絡區塊與頁尾 */
 .contact-container {
   text-align: center;
 }
