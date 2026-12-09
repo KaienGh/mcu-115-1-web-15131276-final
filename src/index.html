@@ -8,27 +8,25 @@
 
     <title>黃楷恩個人網站 | MCU IM</title>
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
     <header class="navbar">
       <div class="container nav-container">
-        <a href="#home" class="logo">KAI-EN HUANG</a>
+        <a href="#" class="logo">Portfolio</a>
 
         <nav>
           <ul class="nav-links">
-            <li><a href="#">首頁</a></li>
-
+            <li><a href="#home" class="active">首頁</a></li>
             <li><a href="#about">關於我</a></li>
-
-            <li><a href="#skills">技能與經歷</a></li>
-
+            <li><a href="#skills">技術</a></li>
             <li><a href="#projects">作品集</a></li>
-
-            <li><a href="#contact">聯絡方式</a></li>
           </ul>
         </nav>
+
+        <button type="button" class="btn-download">下載履歷 <i class="fa-regular fa-file-pdf"></i></button>
       </div>
     </header>
 
@@ -46,7 +44,7 @@
           <div class="hero-buttons">
             <a href="#projects" class="btn primary-btn">查看我的作品</a>
 
-            <a href="https://github.com/CaienGh" target="_blank" class="btn outline-btn">GitHub 主頁</a>
+            <a href="https://github.com/KaienGh" target="_blank" class="btn outline-btn">GitHub 主頁</a>
           </div>
         </div>
 
@@ -158,12 +156,10 @@
 
     <section id="contact" class="section bg-dark">
       <div class="container contact-container">
-        <h2 class="section-title text-white">聯絡方式</h2>
-
         <p class="contact-desc">歡迎透過 GitHub 或電子郵件與我交流 ！</p>
 
         <div class="contact-links">
-          <a href="https://github.com/CaienGh" target="_blank" class="btn primary-btn">GitHub: KaienGh</a>
+          <a href="https://github.com/KaienGh" target="_blank" class="btn primary-btn">GitHub: KaienGh</a>
 
           <a href="#home" class="btn outline-btn-light">回到頂部 ↑</a>
         </div>
@@ -175,5 +171,34 @@
         <p>&copy; 2026 黃楷恩 (Kai-En Huang). All Rights Reserved. | 銘傳大學 115-1 網頁設計期末專案</p>
       </div>
     </footer>
+    <script>
+      const navLinks = document.querySelectorAll(".nav-links a");
+      const sections = document.querySelectorAll("section[id]");
+
+      navLinks.forEach((link) => {
+        link.addEventListener("click", function () {
+          navLinks.forEach((item) => item.classList.remove("active"));
+          this.classList.add("active");
+        });
+      });
+
+      window.addEventListener("scroll", () => {
+        let currentId = "home";
+
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop - 150;
+          if (window.scrollY >= sectionTop) {
+            currentId = section.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href") === `#${currentId}`) {
+            link.classList.add("active");
+          }
+        });
+      });
+    </script>
   </body>
 </html>

@@ -46,32 +46,76 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 68px;
+  height: 76px;
 }
 
+/* 左側藍綠色 Portfolio 標題 */
 .logo {
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   font-weight: 800;
-  color: var(--bg-dark);
+  color: #2596be;
   text-decoration: none;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
 }
 
+/* 中間導覽連結 */
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 28px;
+  gap: 36px;
 }
 
 .nav-links a {
   text-decoration: none;
   color: var(--text-main);
   font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  padding-bottom: 6px;
   transition: color 0.2s;
 }
 
-.nav-links a:hover {
-  color: var(--primary-color);
+/* 當前頁面紫色文字 + 下方小圓點 */
+.nav-links a:hover,
+.nav-links a.active {
+  color: #6366f1;
+  font-weight: 600;
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #6366f1;
+}
+
+/* 右側淺藍圓角下載履歷按鈕 */
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  background-color: #bae6fd;
+  color: #1e293b;
+  border: none;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* 滑鼠放上去變色 */
+.btn-download:hover {
+  background-color: #38bdf8;
+  color: #ffffff;
+  transform: translateY(-2px);
 }
 
 /* 主視覺區 */
